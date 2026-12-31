@@ -1,6 +1,6 @@
 // PERSONALIZE THESE DETAILS
 const CONFIG = {
-  lovedOne: "Thel Thel",                 // Change to their name
+  lovedOne: "Thel Thel Yay",                 // Change to their name
   specialDate: "2026-12-01",             // YYYY-MM-DD: your special date
   letter:`
 Happy 1 Months Anniversary ပါ သဲသဲရေ။ ❤️
