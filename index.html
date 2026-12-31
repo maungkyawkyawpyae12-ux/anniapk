@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10080d">
+  <title>A Little Surprise for You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="app">
+    <section class="screen active" id="welcome">
+      <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+      <div class="heart-logo">♥</div>
+      <h1>Hey, <span id="namePreview">Beautiful</span>...</h1>
+      <p class="muted">I made something special. Just for you.</p>
+      <button class="primary" data-next="question">Open Your Surprise <span>♥</span></button>
+      <p class="tiny">Best experienced with sound on</p>
+    </section>
+
+    <section class="screen" id="question">
+      <div class="step">01 / A LITTLE QUESTION</div>
+      <div class="mini-heart">♥</div>
+      <h2>Before we begin...</h2>
+      <p class="muted">Do you know how special you are to me?</p>
+      <div class="answers">
+        <button class="answer" data-answer="Of course!">Of course! 💗</button>
+        <button class="answer" data-answer="Maybe a little">Maybe a little 🙈</button>
+      </div>
+      <p class="response" id="answerResponse"></p>
+    </section>
+
+    <section class="screen" id="memories">
+      <div class="step">02 / OUR LITTLE WORLD</div>
+      <h2>Little moments,<br><em>big memories.</em></h2>
+      <p class="muted">Every moment with you means so much.</p>
+      <div class="gallery">
+        <figure><img src="firstdate.jpg" alt="Our memory one"><figcaption>My favourite moment</figcaption></figure>
+        <figure><img src="seconddate.jpg" alt="Our memory two"><figcaption>A day to remember</figcaption></figure>
+        <figure><img src="thirddate.jpg" alt="Our memory three"><figcaption>Always you</figcaption></figure>
+      </div>
+      <button class="primary" data-next="letter">Continue <span>→</span></button>
+    </section>
+
+    <section class="screen" id="letter">
+      <div class="step">03 / FROM MY HEART</div>
+      <div class="envelope">💌</div>
+      <h2>A letter for <em>you</em></h2>
+      <div class="letter-card">
+        <p>My dearest,</p>
+        <p class="typed" id="letterText"></p>
+        <p class="signature">With all my love, <span>♥</span></p>
+      </div>
+      <button class="primary" data-next="countdown">One more thing <span>→</span></button>
+    </section>
+
+    <section class="screen" id="countdown">
+      <div class="step">04 / EVERY SECOND COUNTS</div>
+      <h2>Time is sweeter<br><em>with you.</em></h2>
+      <p class="muted">Counting all the moments since our special day.</p>
+      <div class="counter"><strong id="days">000</strong><span>DAYS TOGETHER</span></div>
+      <p class="tiny">Change the special date in script.js to yours.</p>
+      <button class="primary" data-next="gift">Your final surprise <span>♥</span></button>
+    </section>
+
+    <section class="screen" id="gift">
+      <div class="step">05 / A LITTLE GIFT</div>
+      <h2>Made with <em>love.</em></h2>
+      <p class="muted">Tap the gift. There's something waiting for you.</p>
+      <button class="gift" id="giftButton" aria-label="Open gift">🎁</button>
+      <p class="tiny" id="giftHint">Tap to open</p>
+      <div class="final-note" id="finalNote">
+        <div class="couple">🥰 💞 🥰</div>
+        <h2>You are my favourite<br><em>kind of magic.</em></h2>
+        <p>Thank you for being you. No matter what comes next, I hope we keep making beautiful memories together.</p>
+        <div class="video-message">A little video, just for you ❤️</div>
+        <video id="loveVideo" class="love-video" controls playsinline preload="metadata">
+          <source src="lovemoment.mp4" type="video/mp4">
+          Your browser does not support video playback.
+        </video>
+        <div class="big-heart">♥</div>
+        <button class="outline" id="restart">Replay our little story ↻</button>
+      </div>
+    </section>
+    <footer>MADE WITH <span>♥</span> JUST FOR YOU</footer>
+  </main>
+  <audio id="music" src="Tothebone.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
